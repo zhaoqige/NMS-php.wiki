@@ -5,7 +5,7 @@
 
 or
 
-`md5sum seed.txt | cut -d ' ' -f 1`
+`md5sum seed.txt | cut -d ' ' -f 1 | tr -d "\n"`
 
 result: b45cffe084dd3d20d928bee85e7b0f21
 
